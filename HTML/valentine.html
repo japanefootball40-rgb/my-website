@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Forever Valentine ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+<style>
+  /* Global Styles */
+  body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(to bottom right, #ffc0cb, #ffb6c1, #fff0f5);
+    color: #800000;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  h1, h2, h3 {
+    text-align: center;
+  }
+  h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4em;
+    text-shadow: 0 0 10px #ff69b4;
+    margin-top: 1em;
+  }
+  h2 {
+    font-size: 2em;
+    text-shadow: 0 0 5px #ff1493;
+  }
+  section {
+    padding: 60px 20px;
+  }
+
+  /* Hero Section */
+  #hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .heart-btn {
+    margin-top: 20px;
+    font-size: 1.5em;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #ff69b4;
+    color: white;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0% { transform: scale(1);}
+    50% { transform: scale(1.2);}
+    100% { transform: scale(1);}
+  }
+
+  /* Typing animation */
+  .love-letter p {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 0 auto;
+    white-space: pre-wrap;
+    border-right: .15em solid #800000;
+    overflow: hidden;
+    animation: typing 5s steps(100, end) forwards, blink .75s step-end infinite;
+  }
+  @keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+  }
+  @keyframes blink {
+    50% { border-color: transparent }
+  }
+
+  /* Memories Section */
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  .gallery img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s;
+  }
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+
+  /* Reasons Section */
+  .reason-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  .card {
+    background: #fff0f5;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px #ff69b4;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #ff1493;
+  }
+
+  /* Song Section */
+  #song-section {
+    text-align: center;
+  }
+  audio {
+    margin-top: 20px;
+    outline: none;
+  }
+
+  /* Countdown Timer */
+  #countdown {
+    font-size: 2em;
+    text-align: center;
+    color: #c71585;
+  }
+
+  /* Surprise Section */
+  #surprise-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 15px 30px;
+    font-size: 1.5em;
+    border: none;
+    border-radius: 25px;
+    background: #ff69b4;
+    color: white;
+    cursor: pointer;
+  }
+  #surprise-message {
+    display: " WILL TOU BE MY VALENTINE? PLEASEEEEEE";
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    color: #ff1493;
+    animation: fadeIn 2s forwards;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity:1;}
+  }
+
+  /* Floating hearts */
+  .heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #ff69b4;
+    transform: rotate(45deg);
+    animation: float 6s linear infinite;
+  }
+  .heart::before,
+  .heart::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #ff69b4;
+    border-radius: 50%;
+  }
+  .heart::before { top: -10px; left: 0; }
+  .heart::after { left: 10px; top: 0; }
+  @keyframes float {
+    0% { transform: translateY(0) rotate(45deg); opacity:1;}
+    100% { transform: translateY(-800px) rotate(45deg); opacity:0;}
+  }
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section id="hero">
+  <h1>To My Forever Valentine ❤️</h1>
+  <h2>You are my today and all of my tomorrows.</h2>
+  <button class="heart-btn" onclick="showSurprise()">Click for a Surprise 💌</button>
+</section>
+
+<!-- Love Letter Section -->
+<section id="love-letter" class="love-letter">
+  <h2>My Love Letter</h2>
+  <p>
+    My dearest love,
+    Every moment with you is a treasure I hold close to my heart. 
+    Your smile lights up my darkest days, and your love completes me.
+    I promise to cherish, support, and adore you forever.
+  </p>
+</section>
+
+<!-- Memories Section -->
+<section id="memories">
+  <h2>Our Memories</h2>
+  <div class="gallery">
+    <img src="photo_1_2026-02-14_22-44-03.jpg" alt="Memory 1">
+    <img src="photo_2_2026-02-14_22-44-03.jpg" alt="Memory 2">
+    <img src="photo_3_2026-02-14_22-44-03.jpg" alt="Memory 3">
+    <img src="photo_4_2026-02-14_22-44-03.jpg" alt="Memory 4">
+    <img src="photo_5_2026-02-14_22-44-03.jpg" alt="Memory 5">
+    <img src="photo_6_2026-02-14_22-44-03.jpg" alt="Memory 6">
+    <img src="photo_7_2026-02-14_22-44-03.jpg" alt="Memory 6">
+  </div>
+</section>
+
+<!-- Reasons I Love You -->
+<section id="reasons">
+  <h2>10 Reasons I Love You</h2>
+  <div class="reason-cards">
+    <div class="card">Your Smile</div>
+    <div class="card">Your Kindness</div>
+    <div class="card">Your Laughter</div>
+    <div class="card">Your Patience</div>
+    <div class="card">Your Strength</div>
+    <div class="card">Your Eyes</div>
+    <div class="card">Your Voice</div>
+    <div class="card">Your Hugs</div>
+    <div class="card">Your Passion</div>
+    <div class="card">Your Heart</div>
+  </div>
+</section>
+
+<!-- Our Song Section -->
+<section id="song-section">
+  <h2>Our Song 🎶</h2>
+  <p>This song reminds me of you because...</p>
+  <audio controls>
+    <source src="mysong.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</section>
+
+<!-- Countdown Timer -->
+<section id="countdown-section">
+  <h2>Countdown to Our Anniversary</h2>
+  <div id="countdown"></div>
+</section>
+
+<!-- Surprise Section -->
+<section id="surprise">
+  <button id="surprise-btn" onclick="showSurpriseVideo()">Reveal My Love ❤️</button>
+
+  <!-- Hidden video that will appear on click -->
+  <div id="surprise-video" style="display:none; text-align:center; margin-top:20px;">
+    <video width="500" controls autoplay>
+      <source src="mylove.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p style="font-size:1.5em; color:#ff1493; margin-top:10px;">I made this just for you ❤️</p>
+  </div>
+</section>
+
+<script>
+  // Countdown Timer
+  const countDownDate = new Date("Feb 14, 2027 00:00:00").getTime();
+  const countdownEl = document.getElementById("countdown");
+  setInterval(() => {
+    const now = new Date().getTime();
+    const distance = countDownDate - now;
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000*60*60));
+    const minutes = Math.floor((distance % (1000*60*60)) / (1000*60));
+    const seconds = Math.floor((distance % (1000*60)) / 1000);
+    countdownEl.innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+  }, 1000);
+
+  // Surprise Button
+  function showSurpriseVideo() {
+  const videoDiv = document.getElementById("surprise-video");
+  videoDiv.style.display = "block";
+  
+  // Optional: scroll to the video automatically
+  videoDiv.scrollIntoView({ behavior: "smooth" });
+
+  // Optional: create floating hearts when the video appears
+  for(let i=0; i<30; i++) {
+    createHeart();
+  }
+}
+
+
+  // Floating Hearts
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.style.left = Math.random()*window.innerWidth + "px";
+    heart.style.animationDuration = 3 + Math.random()*3 + "s";
+    document.body.appendChild(heart);
+    setTimeout(()=> heart.remove(), 6000);
+  }
+</script>
+</body>
+</html>
